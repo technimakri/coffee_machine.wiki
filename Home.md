@@ -4,7 +4,7 @@
 Enter one of the commands on the same line: `buy, fill, take, remaining, exit`.
 
 ## Buy action
-This is used to order and purchase a virtual coffee. Select a coffee from the given menu or go back to the main menu. `1, 2, 3, back`. If the machine has enough resources, it will 'make' a coffee.
+This is used to order and purchase a virtual coffee. Input a command to select a coffee from the given menu or go back to the main menu: `1, 2, 3, back`. If the machine has enough resources, it will 'make' a coffee.
 
 ## Fill action
 Used to add resources to the machine. On each line enter an integer to add that many resources to the machine.
